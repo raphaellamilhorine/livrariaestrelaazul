@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<title>FlexBlog</title>
+	<title><?= $title ?></title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 	<link href="https://fonts.googleapis.com/css?family=Nunito:400,400i,700" rel="stylesheet">
@@ -13,33 +13,34 @@
 		<div class="superinfo">
 			<p>Seg / Sex - 08:00 às 18:00</p>
 			<a href="tel:+552199999999">+55 21 9999-9999</a>
-			<p>Av. Ali Perto, 330, Botafogo - RJ</p>
+			<p>Av. Doces Sonhos, 240, Arco Íris - PR</p>
 		</div>
 	</div>
 	
 	<header class="menu-bg">
 		<div class="menu">
 			<div class="menu-logo">
-				<a href="#">FlexBlog</a>
+				<a href="#">Livraria Estrela Azul</a>
 			</div>
 			<nav class="menu-nav">
 				<ul>
 					<li><a href="#sobre">Sobre</a></li>
-					<li><a href="#produtos">Produtos</a></li>
-					<li><a href="#preco">Preço</a></li>
+					<li><a href="#produtos">Livros</a></li>
+					<li><a href="#preco">Planos</a></li>
 					<li><a href="#qualidade">Qualidade</a></li>
 				</ul>
 			</nav>
 		</div>
 	</header>
 	
-	<h1 class="introducao">Novos valores e<br>Propriedades de CSS</h1>
+	<h1 class="introducao">Bem vindo à Livraria<br>Estrela Azul</h1>
+	<h2><?= $lenda ?></h2>
 	
 	<section class="sobre" id="sobre">
 		<div class="sobre-info">
 			<h1>Sobre</h1>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão das condições inegavelmente apropriadas objetivos.</p>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão das condições inegavelmente apropriadas objetivos.</p>
+			<p>Nossa livraria nasceu com o propósito de oferecer obras que inspiram, emocionam e transformam. Aqui você encontra desde clássicos da literatura até lançamentos contemporâneos.</p>
+			<p>A Estrela Azul acredita que a leitura ilumina caminhos, expande horizontes e conecta pessoas. Embarque conosco nessa aventura a fim de descobrir seu próximo livro favorito.</p>
 		</div>
 		<div class="sobre-img">
 			<img src="/imgs/sobre1.jpg" alt="Sobre 1">
@@ -50,93 +51,93 @@
 	</section>
 	
 	<section class="produtos" id="produtos">
-		<h1>Produtos</h1>
+		<h1>Livros</h1>
 		<div class="produtos-container">
 			<div class="produtos-item purple">
-				<h2>Purple</h2>
-				<img src="/imgs/produtos1.jpg" alt="Produtos 1">
+				<h2>Romance</h2>
+				<img src="/imgs/livro1.jpg" alt="Romance">
 			</div>
 			<div class="produtos-item pink">
-				<h2>Pink</h2>
-				<img src="/imgs/produtos2.jpg" alt="Produtos 2">
+				<h2>Literatura Infantil</h2>
+				<img src="/imgs/livro2.jpg" alt="Literatura Infantil">
 			</div>
 			<div class="produtos-item blue">
-				<h2>Blue</h2>
-				<img src="/imgs/produtos3.jpg" alt="Produtos 3">
+				<h2>Ficção Científica Social</h2>
+				<img src="/imgs/livro3.jpg" alt="Ficção Científica Social">
 			</div>
 		</div>
 	</section>
 	
 	<section class="preco" id="preco">
 		<div class="preco-item">
-			<h2>Cobre</h2>
+			<h2>Básico</h2>
 			<span><sup>R$</sup>19</span>
 			<ul>
-				<li>Planos Ilimitados</li>
-				<li>Acesso Restrito</li>
-				<li>Conteúdo Secreto</li>
-				<li>Suporte 24h</li>
+				<li>Recomendações Semanais</li>
+				<li>Clube de Leitura</li>
+				<li>Descontos Exclusivos</li>
+				<li>Atendimento Prioritário</li>
 			</ul>
-			<a href="#">Comprar</a>
+			<a href="#">Assinar</a>
 		</div>
 		
 		<div class="preco-item">
-			<h2>Prata</h2>
+			<h2>Intermediário</h2>
 			<span><sup>R$</sup>39</span>
 			<ul>
-				<li>Planos Ilimitados</li>
-				<li>Acesso Restrito</li>
-				<li>Conteúdo Secreto</li>
-				<li>Suporte 24h</li>
-				<li>Compra Exclusiva</li>
+				<li>Recomendações Semanais</li>
+				<li>Clube de Leitura</li>
+				<li>Descontos Exclusivos</li>
+				<li>Atendimento Prioritário</li>
+				<li>Pré-venda Especial</li>
 			</ul>
-			<a href="#">Comprar</a>
+			<a href="#">Assinar</a>
 		</div>
 		
 		<div class="preco-item">
-			<h2>Ouro</h2>
+			<h2>Premium</h2>
 			<span><sup>R$</sup>79</span>
 			<ul>
-				<li>Planos Ilimitados</li>
-				<li>Acesso Restrito</li>
-				<li>Conteúdo Secreto</li>
-				<li>Suporte 24h</li>
-				<li>Compra Exclusiva</li>
-				<li>Download dos Itens</li>
+				<li>Recomendações Semanais</li>
+				<li>Clube de Leitura</li>
+				<li>Descontos Exclusivos</li>
+				<li>Atendimento Prioritário</li>
+				<li>Pré-venda Especial</li>
+				<li>Acesso a conteúdos digitais</li>
 			</ul>
-			<a href="#">Comprar</a>
+			<a href="#">Assinar</a>
 		</div>
 	</section>
 	
 	<section class="qualidade" id="qualidade">
 		<div class="qualidade-item">
-			<h2>Inteligente</h2>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão </p>
+			<h2>Curadoria Especial</h2>
+			<p>Selecionamos livros com atenção e carinho, garantindo qualidade e diversidade literária.</p>
 		</div>
 		
 		<div class="qualidade-item">
-			<h2>Compacto</h2>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão das condições inegavelmente</p>
+			<h2>Entrega rápida</h2>
+			<p>Seu pedido chega até você em tempo recorde, com segurança e cuidado.</p>
 		</div>
 		
 		<div class="qualidade-item">
-			<h2>Econômico</h2>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão </p>
+			<h2>Melhor Custo-benefício</h2>
+			<p>Preços acessíveis e programas de fidelidade pensados para você.</p>
 		</div>
 		
 		<div class="qualidade-item">
-			<h2>Transparente</h2>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão </p>
+			<h2>Transparência</h2>
+			<p>Garantimos clareza em todos os processos, da compra à entrega.</p>
 		</div>
 		
 		<div class="qualidade-item">
-			<h2>Opaco</h2>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão das condições inegavelmente</p>
+			<h2>Variedade</h2>
+			<p>Um catálogo completo com diversas categorias literárias.</p>
 		</div>
 		
 		<div class="qualidade-item">
-			<h2>Sustentável</h2>
-			<p>O que temos que ter sempre em mente é que a determinação clara de objetivos afeta positivamente a correta previsão </p>
+			<h2>Compromisso Ambiental</h2>
+			<p>Trabalhamos com fornecedores que respeitam o meio ambiente.</p>
 		</div>
 		
 	</section>
@@ -144,7 +145,7 @@
 	<section class="newsletter">
 		<div class="newsletter-info">
 			<h1>Newsletter</h1>
-			<p>assine e fique por dentro das novidades</p>
+			<p>Receba ofertas, novidades e lançamentos exclusivos</p>
 		</div>
 		<form class="newsletter-form">
 			<input type="text" placeholder="Seu e-mail">
@@ -153,7 +154,7 @@
 	</section>
 	
 	<footer class="footer">
-		<p>FlexBlog © Todos os direitos reservados.</p>
+		<p>Livraria Estrela Azul © Todos os direitos reservados.</p>
 	</footer>
 
 </body>

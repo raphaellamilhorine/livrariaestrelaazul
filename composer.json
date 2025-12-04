@@ -1,5 +1,5 @@
 {
-    "name": "ronanzenatti/levelup-games",
+    "name": "raphaellamilhorine/livraria",
     "description": "Projeto da aula de Programação para Internet do curso de GTI da Fatec Jahu",
     "type": "project",
     "license": "MIT",
@@ -10,8 +10,8 @@
     },
     "authors": [
         {
-            "name": "Ronan Adriel Zenatti",
-            "email": "ronan.zenatti@fatec.sp.gov.br"
+            "name": "Raphaella Macedo Parietti Milhorine",
+            "email": "raphaella.milhorine@fatec.sp.gov.br"
         }
     ],
     "minimum-stability": "stable",
